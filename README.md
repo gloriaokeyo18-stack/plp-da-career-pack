@@ -14,7 +14,7 @@ This repository contains my career readiness portfolio for the **Power Learn Pro
 
 | Repository | Focus Area | Key Tools & Deliverables |
 | :--- | :--- | :--- |
-| **[plp-capstone-c-gloria-okeyo](https://github.com/<gloriaokeyo18-stack>/plp-da-capstone-c-gloria-okeyo)** | **Capstone (Track C — Public Health):** Fetal Health Cardiotocography (CTG) Triage Analysis (`n = 2,113` unique tracings) | Python, pandas, SciPy, SQLite, SQL (`JOIN`, `GROUP BY ... HAVING`, window functions), Matplotlib/Seaborn, Executive Summary |
+| **[plp-capstone-da-c-gloria-okeyo](https://github.com/gloriaokeyo18-stack/plp-capstone-da-c-gloria-okeyo)** | **Capstone (Track C — Public Health):** Fetal Health Cardiotocography (CTG) Triage Analysis (`n = 2,113` unique tracings) | Python, pandas, SciPy, SQLite, SQL (`JOIN`, `GROUP BY ... HAVING`, window functions), Matplotlib/Seaborn, Executive Summary |
 | **[https://github.com/gloriaokeyo18-stack/plp-da-a4-student-eda-and-board-report.git]** | **Weekly Assignment (Data Wrangling & EDA):** End-to-end Python workflow auditing raw tabular data for completeness and consistency, resolving missing values, standardizing schemas and data types, and exporting an analysis-ready dataset | Python, pandas, NumPy, Data Quality Auditing, Visual Storytelling |
 | **[https://github.com/gloriaokeyo18-stack/plp-da-a7-pesapap-growth-analytics.git]** | **Weekly Assignment (SQL & Analytical Querying):** Structured statistical profiling and visual analysis in Python uncovering key distributions, feature relationships, and segment-level trends to guide data-driven conclusions. | SQL, Relational Schema Design, Aggregations, KPI Reporting |
 
