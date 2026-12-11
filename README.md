@@ -5,8 +5,8 @@ This repository contains my career readiness portfolio for the **Power Learn Pro
 ---
 
 ## Links & Online Presence
-* **GitHub Profile:** [github.com/<gloriaokeyo18-stack>](https://github.com/<gloriaokeyo18-stack>)
-* **LinkedIn Profile:** [linkedin.com/in/<Gloria-Okeyo>](www.linkedin.com/in/gloria-okeyo-8b625b191)
+* **GitHub Profile:** [https://github.com/<gloriaokeyo18-stack]
+* **LinkedIn Profile:** [www.linkedin.com/in/gloria-okeyo-8b625b191]
 * **LinkedIn Capstone Post:** [View Fetal Health CTG Triage Analysis Post](<paste-your-linkedin-post-url>)
 
 ---
