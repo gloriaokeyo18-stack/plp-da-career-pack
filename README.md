@@ -5,8 +5,8 @@ This repository contains my career readiness portfolio for the **Power Learn Pro
 ---
 
 ## Links & Online Presence
-* **GitHub Profile:** [github.com/<your-github-username>](https://github.com/<your-github-username>)
-* **LinkedIn Profile:** [linkedin.com/in/<your-linkedin-handle>](https://www.linkedin.com/in/<your-linkedin-handle>)
+* **GitHub Profile:** [github.com/<gloriaokeyo18-stack>](https://github.com/<gloriaokeyo18-stack>)
+* **LinkedIn Profile:** [linkedin.com/in/<Gloria-Okeyo>](www.linkedin.com/in/gloria-okeyo-8b625b191)
 * **LinkedIn Capstone Post:** [View Fetal Health CTG Triage Analysis Post](<paste-your-linkedin-post-url>)
 
 ---
@@ -15,9 +15,9 @@ This repository contains my career readiness portfolio for the **Power Learn Pro
 
 | Repository | Focus Area | Key Tools & Deliverables |
 | :--- | :--- | :--- |
-| **[plp-capstone-c-gloria-okeyo](https://github.com/<your-github-username>/plp-capstone-c-gloria-okeyo)** | **Capstone (Track C — Public Health):** Fetal Health Cardiotocography (CTG) Triage Analysis (`n = 2,113` unique tracings) | Python, pandas, SciPy, SQLite, SQL (`JOIN`, `GROUP BY ... HAVING`, window functions), Matplotlib/Seaborn, Executive Summary |
-| **[<assignment-repo-1>](https://github.com/<your-github-username>/<assignment-repo-1>)** | **Weekly Assignment (Data Wrangling & EDA):** `<Brief description of your best Python/EDA assignment>` | Python, pandas, NumPy, Data Quality Auditing, Visual Storytelling |
-| **[<assignment-repo-2>](https://github.com/<your-github-username>/<assignment-repo-2>)** | **Weekly Assignment (SQL & Analytical Querying):** `<Brief description of your best SQL/metrics assignment>` | SQL, Relational Schema Design, Aggregations, KPI Reporting |
+| **[plp-capstone-c-gloria-okeyo](https://github.com/<gloriaokeyo18-stack>/plp-da-capstone-c-gloria-okeyo)** | **Capstone (Track C — Public Health):** Fetal Health Cardiotocography (CTG) Triage Analysis (`n = 2,113` unique tracings) | Python, pandas, SciPy, SQLite, SQL (`JOIN`, `GROUP BY ... HAVING`, window functions), Matplotlib/Seaborn, Executive Summary |
+| **[<assignment-repo-1>](https://github.com/<gloriaokeyo18-stack>/<assignment-repo-1>)** | **Weekly Assignment (Data Wrangling & EDA):** `<Brief description of your best Python/EDA assignment>` | Python, pandas, NumPy, Data Quality Auditing, Visual Storytelling |
+| **[<assignment-repo-2>](https://github.com/<gloriaokeyo18-stack>/<assignment-repo-2>)** | **Weekly Assignment (SQL & Analytical Querying):** `<Brief description of your best SQL/metrics assignment>` | SQL, Relational Schema Design, Aggregations, KPI Reporting |
 
 ---
 
