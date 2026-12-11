@@ -5,8 +5,8 @@ This repository contains my career readiness portfolio for the **Power Learn Pro
 ---
 
 ## Links & Online Presence
-* **GitHub Profile:** [https://github.com/gloriaokeyo18-stack]
-* **LinkedIn Profile:** [www.linkedin.com/in/gloria-okeyo-8b625b191]
+* **GitHub Profile:** [gloriaokeyo18-stack](https://github.com/gloriaokeyo18-stack)
+* **LinkedIn Profile:** [Gloria Okeyo](www.linkedin.com/in/gloria-okeyo-8b625b191)
 
 ---
 
