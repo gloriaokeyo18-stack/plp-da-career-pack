@@ -5,6 +5,7 @@
 * **Date & Time:** 2026-12-12 at 17:10 EAT
 * **Duration:** 13 minutes
 * **Topics Covered:** Capstone walkthrough (`plp-capstone-c-gloria-okeyo`), SQL joins & aggregations, statistical concepts (mean vs. median, p-values), and STAR behavioural storytelling.
+*  **Link:** https://drive.google.com/file/d/1vW415jABwChWNuoEe41ZKsZUlAGzKTpo/view?usp=sharing
 
 ---
 
