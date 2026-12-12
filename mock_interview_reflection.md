@@ -1,9 +1,9 @@
 # Mock Interview Reflection — Gloria Okeyo
 
 ## Session Details
-* **Interviewer:** `<Name of Peer or Mentor>` (`<Role / Cohort / Organization>`)
-* **Date & Time:** `<YYYY-MM-DD, e.g., 2026-12-12 at 14:00 EAT>`
-* **Duration:** `20 minutes`
+* **Interviewer:** Alex Kariuki (Peer / Data Analytics / Power Learn Project)
+* **Date & Time:** 2026-12-12 at 17:10 EAT
+* **Duration:** 13 minutes
 * **Topics Covered:** Capstone walkthrough (`plp-capstone-c-gloria-okeyo`), SQL joins & aggregations, statistical concepts (mean vs. median, p-values), and STAR behavioural storytelling.
 
 ---
